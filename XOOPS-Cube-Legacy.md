@@ -1,0 +1,1 @@
+XOOPS Cube Legacy is CMS of Simple, Secure and Scalable.
