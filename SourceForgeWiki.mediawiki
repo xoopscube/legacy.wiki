@@ -1,4 +1,3 @@
-
 =XOOPS Cube Project Documents=
 ==Learning about XOOPS Cube==
 * [[GettingStartedFAQ]]
@@ -108,13 +107,11 @@ So user-side documents in xoopscube.org/wiki are not imported, only linked.</pre
 ** [[Legacy_Module_Development_Block_First|How to develop first block]]
 By this document, you can learn the base part of how to develop blocks in your modules.
 
-
 * [[Legacy_Module_Preference|How to setup Module preference]]
 
 * Preload
 ** [[Legacy_ActionFilter_Overview|Whats ActionFilter]]
 Preload mechanism is realized by the Action Filter feature of Cube layer. Overview of the action filter feature provided by XOOPS Cube.
-
 ** [[Legacy_Preload_Overview|About preload]]
 ** Preload sample
 *** [[Legacy_Preload_Ban_Access|How to ban access to userinfo]]
