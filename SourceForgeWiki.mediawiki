@@ -1,0 +1,171 @@
+
+=XOOPS Cube Project Documents=
+==Learning about XOOPS Cube==
+* [[GettingStartedFAQ]]
+* [[Features]]
+* [[Requirements]]
+* [[Architecture]]
+* [[CommunityProjects]]
+==How to join us==
+* [[Project_Direction|Project Direction]]
+* [[Monitor_the_Project|How to monitor the project]]
+* [[The_Bug_Tracker|The Bug Tracker]]
+* [[Submit_a_Patch|The Patch Tracker]]
+* [[The_CVS_Convention|The CVS convention]]
+* [[Document_Editing_Rules|Rules about Editing this Document]]
+* [[Help Requested]]
+==Development==
+(This document tree is made by referring blender.org document tree)
+* [[Get_Involved|Get Involved]] - [[Get_Involved]] Information on how to get involved in the development and maintenance of XOOPS Cube.
+* Archtecture - Pages about XOOPS Cube design ideas.
+* [[The_Guides_And_Standards|Guides & Standards]] - Documents on XOOPS Cube source code, how to write patches or code new features.
+** [[Getting_started|Getting Started]] - Checkout the source with CVS
+** [[The_Coding_Style_Guide|Coding Style Guide]] - Documentation on the coding style for XOOPS Cube
+** [[The_CVS_Convention|The CVS Convention]] - Rules on the CVS of this project
+** [[Submit_a_Patch|Submit a Patch]] - Using Patch
+
+==Copyright==
+All content here is licensed under the [http://creativecommons.org/licenses/by-sa/2.5/ Creative Commons Attribution-ShareAlike 2.5] unless noted otherwise.
+
+
+
+=XOOPS Cube API Documents=
+==Introduction==
+(under construction)
+
+* Introduction
+* [[XCube_Getting_Started_FAQ|Getting Started FAQ & Known Issue]]
+* [[XCube_Overview|Overview]]
+* Tools
+
+==Programming Guide==
+(under construction)
+
+* [[The_Basic_Of_XCube_Delegate|The Basic Of XCube Delegate]]
+* [[XCube_Rendser_System|Render System]]
+* [[XCube_ActionFilter_Overview|ActionFilter　Overview]]
+* ActionForm　Overview
+
+=Legacy API Documents=
+* [[Improvement_of_Legacy_Language_File|Improvement of Legacy Language File]]
+
+<br>
+(under construction)
+* [[Legacy_GettingStartedFAQ]]
+* [[Legacy_Features]]
+* [[Legacy_Requirements]]
+* [[Legacy_Install_And_Upgrade]]
+* [[Legacy_SettingUpYourSite]]
+* [[Legacy_SiteBuildFAQ]]
+
+<br>
+----<br>
+----
+=About XOOPSCube Legacy=
+----
+<pre>These pages below this line are imported from xoopscube.org/wiki at Dec 8.2007
+The purpose is to concentrate developmental document into this wiki in sf.net.
+So user-side documents in xoopscube.org/wiki are not imported, only linked.</pre>
+----
+
+==BasicTutorial==
+* [http://xoopscube.org/modules/pukiwiki/index.php?XOOPSCubeLegacy%2FBasicTutorial%2FGettingStarted Basic Layout]
+* [http://xoopscube.org/modules/pukiwiki/index.php?XOOPSCubeLegacy%2FBasicTutorial%2FXOOPSCubeLegacyInstall Getting Started]
+* [http://xoopscube.org/modules/pukiwiki/index.php?XOOPSCubeLegacy%2FBasicTutorial%2FBasicLayout Legacy Install]
+
+==CVS==
+* [http://xoopscube.org/modules/pukiwiki/?XOOPSCubeLegacy%2FCVS CVS Tutorial at xoopscube.org/wiki]
+
+==CookBook==
+* [[PHP_PHPClassConstructors|PHP Class Contructions]]
+* [[Legacy_PreloadWithoutClass|Preload without class]]
+* [[Legacy_QuickSelectForm|Select form in Legacy Modules]]
+
+==Distribution==
+* [[Distribution|What is distribution about XOOPSCube Legacy or XOOPSCube.]]
+
+==FAQ==
+* [[Legacy_FAQ|FAQ about developing XOOPSCube Legacy]]
+
+==HowToUpgrade==
+* [http://xoopscube.org/modules/pukiwiki/?XOOPSCubeLegacy%2FHowToUpgrade document about if using RC or Beta version, how to upgrade at xoopscube.org/wiki]
+* [[Upgrade22|Upgrade from XCL2.1.* to XCL2.2]]
+
+==Kernel==
+* [[Legacy_Kernel|Legacy Kernel]]
+* [[Legacy_RenderSystem|Legacy Render System]]
+
+
+==Migration==
+* [http://xoopscube.org/modules/pukiwiki/?XOOPSCubeLegacy%2FMigration upgrade from different Xoops releases. at xoopscube.org/wiki]
+
+==ModuleCompatibility==
+* [[Legacy_Mobule_Compatibility_Common_Problems|Common problems]]
+* [http://xoopscube.org/modules/pukiwiki/?XOOPSCubeLegacy%2FModuleCompatibility Modules having compatibility with XOOPS2.0 at xoopscube.org/wiki]
+
+==Module development programming guide==
+* Block
+** [[Legacy_Module_Development_Block_First|How to develop first block]]
+By this document, you can learn the base part of how to develop blocks in your modules.
+
+
+* [[Legacy_Module_Preference|How to setup Module preference]]
+
+* Preload
+** [[Legacy_ActionFilter_Overview|Whats ActionFilter]]
+Preload mechanism is realized by the Action Filter feature of Cube layer. Overview of the action filter feature provided by XOOPS Cube.
+
+** [[Legacy_Preload_Overview|About preload]]
+** Preload sample
+*** [[Legacy_Preload_Ban_Access|How to ban access to userinfo]]
+*** [[Legacy_Preload_Close_Site|How to emergency close site]]
+
+* [[Legacy_Programming_Migration|Programming Migration from XOOPS2.0]]
+
+* [[Legacy_TextFilter_Overview|Like MyTextSanitizer in XOOPS2.0]]
+
+* User
+: XOOPS Cube Legacy has two kinds of user information. One of them is XoopsUser?? for the comapatibility. Another one is the principal object of XOOPS Cube layer.
+** [[Legacy_User_Overview|User Overview]]
+** [[Legacy_User_Display_Profile|How to display profile on templates]]
+** [[Legacy_User_Get_Current_User|How to get the current user]]
+
+** YourFirstModule
+*** [[Improvement_of_Legacy_Language_File|Improvement of Legacy Language File]]
+
+* [[Legacy_JavaScript|JavaScript(jQuery)]]
+
+* [[Legacy_Utils]]
+
+* Delegate Interfaces
+** [[Legacy_AbstractProgressDelegate|Workflow]]
+** [[Legacy_AbstractProgressClientDelegate|workflow client]]
+
+==ThemeDevelopment==
+* [[Legacy_Theme_Development|How to develop legacy theme.]]
+
+==Tools==
+===Development Aids===
+** [https://github.com/suin/xoops-adelie-debug Adelie Debug Preload]
+** [http://suin.asia/2010/01/30/xoops_cube_legacy_developer_s_cheat-sheet_1.2 XOOPS Cube Legacy Developers Cheat-sheet 1.2]
+
+===Module Generators===
+*[http://xoops-shade.sourceforge.jp/wiki/index.php?cubson Cubson] C# module generator(Japanese).
+*[http://sourceforge.jp/projects/mulab/releases/?package_id=9608 Tubson] Duplicable version of Cubson.
+*[http://xoopsdev.com/ TubsonP] PHP version of Tubson(English).
+===Theme Generators===
+*[http://xoopsdev.com/modules/page/?guide%2Fthemaker Thamaker] Theme Generator.
+
+==TutorialCenter==
+in XOOPSCubeLegacy, "changing operation from the origin, without adding a hand to the existing file" is possible. The following is shown as the sample. This utilizes the function of Preload and Delegate.
+* [[XCL_Programing_Sample_UsergroupField_Add|A user group is made to increase the field.]] [[XCL_Programing_Sample_UsergroupField_Add;ja|(ja)]]
+* [[XCL_Programing_Sample_Delegate_Showblocks|How to issue a block is made to transfer to another logic.]][[XCL_Programing_Sample_Delegate_Showblocks;ja|(ja)]]
+
+==VideoTutorial==
+* GettingStarted
+** [http://homepage.mac.com/minahito/flash_tutorials/InstallXCLtoXAMPP.html Install XOOPS Cube Legacy to XAMPP environment]
+** [http://homepage.mac.com/minahito/flash_tutorials/ControlPanelConcept.html Control Panel UI Concept]
+* Miscellaneous
+** [http://homepage.mac.com/minahito/flash_tutorials/cvs_tutorial.html How to check out XOOPS Cube from CVS with Eclipse]
+* UserManagement
+** [http://homepage.mac.com/minahito/flash_tutorials/HowToAddNewUser.html How to: add a new user][[image:Flag_taiwan.png]][[image:Flag_taiwan.png]][[image:Flag_korean.png]]
