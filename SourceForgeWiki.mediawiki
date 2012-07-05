@@ -120,8 +120,7 @@ By this document, you can learn the base part of how to develop blocks in your m
 
 * [[Legacy_TextFilter_Overview|Like MyTextSanitizer in XOOPS2.0]]
 
-* User
-: XOOPS Cube Legacy has two kinds of user information. One of them is XoopsUser?? for the comapatibility. Another one is the principal object of XOOPS Cube layer.
+* User: XOOPS Cube Legacy has two kinds of user information. One of them is XoopsUser?? for the comapatibility. Another one is the principal object of XOOPS Cube layer.
 ** [[Legacy_User_Overview|User Overview]]
 ** [[Legacy_User_Display_Profile|How to display profile on templates]]
 ** [[Legacy_User_Get_Current_User|How to get the current user]]
