@@ -1,1 +1,1 @@
-[New Version Release Process][ReleaseProcess]
+[New Version Release Process](ReleaseProcess)
