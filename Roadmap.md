@@ -5,3 +5,4 @@
 
 ## 2.4
 * Bootstrap from Twitter theme and template as default
+* PHP 5.4/5.5 ready
