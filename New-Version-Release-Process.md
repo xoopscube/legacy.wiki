@@ -5,5 +5,6 @@
     * include/version.php
     * include/cubecore_init.php
 * Download the latest master files from https://github.com/xoopscube/legacy/downloads
-* Change the name to "Package_Legacy_X_X_X.zip", "Package_Legacy_X_X_X_Beta_X.zip" in your local computer.
+* Tagging like `git tag -a r2_2_03_Beta_1 -m "Legacy 2.2.3 Beta 1"`
+* `git push --tags`
 * Announce the release at http://xoopscube.org/, http://xoopscube.jp/
