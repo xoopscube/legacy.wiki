@@ -142,12 +142,12 @@ By this document, you can learn the base part of how to develop blocks in your m
 * [[Legacy_Theme_Development|How to develop legacy theme.]]
 
 ==Tools==
-===Development Aids===
+===Development===
 ** [https://github.com/suin/xoops-adelie-debug Adelie Debug Preload]
 ** [http://suin.asia/2010/01/30/xoops_cube_legacy_developer_s_cheat-sheet_1.2 XOOPS Cube Legacy Developers Cheat-sheet 1.2]
 
 ===Module Generators===
-*[http://xoops-shade.sourceforge.jp/wiki/index.php?cubson Cubson] C# module generator(Japanese).
+*[https://osdn.net/projects/xoops-shade/] C# module generator(Japanese).
 *[http://sourceforge.jp/projects/mulab/releases/?package_id=9608 Tubson] Duplicable version of Cubson.
 *[http://xoopsdev.com/ TubsonP] PHP version of Tubson(English).
 ===Theme Generators===
