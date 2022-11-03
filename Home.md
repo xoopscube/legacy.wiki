@@ -1,6 +1,5 @@
-# Welcome to XOOPSCube Legacy wiki!
+## XOOPSCUBE  
 
-## XOOPSCUBE 
 Simple, Secure and Scalable  
 Web Application Platform and Content Management System
 
@@ -14,11 +13,12 @@ The XCL bundle package is designed for easy usage and to benefit from the perfor
 ### Secure
 
 XCube Core (©2005 Minahito, BSD) is secure by design, in software engineering, means that software products and capabilities have been designed to be foundationally secure.
-However, the module Protector (Peak Network Japan) is installed to provide an extra layer of security to the subsystem Legacy which ensures backwards compatibility with the older system XOOPS2 (©2002 Kazumi Ono @Onokazu, GPL2) and later XOOPS2-JP Japanese versions with multibyte character support.
+However, the module Protector (©Peak Network Japan) is installed to provide an extra layer of security to the subsystem Legacy which ensures backwards compatibility with the older system XOOPS2 (©2002 Kazumi Ono @Onokazu, GPL2) and later XOOPS2-JP Japanese versions with multibyte character support.
 
 ### Scalable 
 
-Scaling a web application means allowing more people to use the application and being able to meet increasing demand, without changing the code, data or the trusted system.
+Scaling a web application platform means allowing more people to use the application and being able to meet increasing demand,  
+without changing the code, data or the trusted system.
 
 ### Self-Host
 
@@ -28,13 +28,13 @@ Self-hosted platforms are decentralized, allow for superior accessibility, custo
 ### XCL version 2.3.+
 
 XCL Web Application Platform is the latest distribution package updated to PHP 7.2.+  
-Among the platform modules, XCL features X-elFinder, a file manager with cloud support, 
-wysiwyg content editor, user management with granular permissions, and X-Update manager 
-to install modules, themes and add-ons (preload or single file components).  
+The XCL Bundle Package features X-elFinder, a file manager with cloud support,   
+wysiwyg CKEditor with custom plugins, user group management with granular permissions,  
+and X-Update manager to install modules, themes and preloads (single file components).  
 
 * [Overview features](wiki/Features)
 * [Getting started ](wiki/Getting-started)
-* [Getting started ](wiki/License)
+* [License ](wiki/License)
 * [Customization ](wiki/Customize)
 * [Localization ](wiki/Localization)
 * [Update Manager ](wiki/Update-manager)
