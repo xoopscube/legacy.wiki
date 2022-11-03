@@ -30,8 +30,8 @@ Below is a list of some of XOOPSCube Legacy features.
 - Templates management
 - Update manager dashboard for continuous delivery
 
-XCL is framework agnost, you have a free choice of PHP, JS, CSS frameworks
-and an abundant third-party modules and extensions (preloads, single file components)  
+XOOPSCube Legacy is framework agnost — you have a free choice of PHP, JS, CSS frameworks  
+and an abundant third-party modules and extensions (add-ons, preloads, single file components)   
 to customize functionality.
 
 
