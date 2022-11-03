@@ -1,21 +1,36 @@
 # Welcome to XOOPSCube Legacy wiki!
 
-## XOOPSCUBE - Simple, Secure and Scalable
-Web Application Platform - Content Management System
+## XOOPSCUBE 
+Simple, Secure and Scalable  
+Web Application Platform and Content Management System
 
-## Self-host
+## Overview
 
-XOOPSCube is a self-hosted open source application that runs on the most popular web server stack - Apache, MySQL, PHP.  
-Self-hosted platforms are decentralized, allow for superior accessibility for customizing functions and style, which means  
-you are not dependent on a centralized service and are free to choose your hosting service. This allows for extreme mobility  
-when your number of users increase.
+### Simple 
 
-## XCL version 2.3
+XOOPSCube Legacy (XCL) is a free and open-source Web Application Platform (WAP) empowering site owners to build, manage and deploy scalable web applications, custom Content Management System (CMS), forums, community discussion board and knowledge management systems, or multiple blogs (e.g. WordPress).  
+The XCL bundle package is designed for easy usage and to benefit from the performance of the most popular web server stack : Apache, MySQL and PHP.
 
-XCL Web Application Platform is the latest distribution package update to PHP7.  
-Among other modules, XCL features X-elFinder, a file manager with cloud support,  
-a wysiwyg content editor, user management with granular permissions, and X-Update  
-store manager to install modules, themes and add-ons from the Admin Control Panel.   
+### Secure
+
+XCube Core (©2005 Minahito, BSD) is secure by design, in software engineering, means that software products and capabilities have been designed to be foundationally secure.
+However, the module Protector (Peak Network Japan) is installed to provide an extra layer of security to the subsystem Legacy which ensures backwards compatibility with the older system XOOPS2 (©2002 Kazumi Ono @Onokazu, GPL2) and later XOOPS2-JP Japanese versions with multibyte character support.
+
+### Scalable 
+
+Scaling a web application means allowing more people to use the application and being able to meet increasing demand, without changing the code, data or the trusted system.
+
+### Self-Host
+
+Self-hosted platforms are decentralized, allow for superior accessibility, customization of features and style, which means you are not dependent on a centralized service and are also free to choose your hosting service as the number of users grows. You have full control over your own data and services, rather than depending on expensive third-party services (cloud, saas).
+
+
+### XCL version 2.3.+
+
+XCL Web Application Platform is the latest distribution package updated to PHP 7.2.+  
+Among the platform modules, XCL features X-elFinder, a file manager with cloud support, 
+wysiwyg content editor, user management with granular permissions, and X-Update manager 
+to install modules, themes and add-ons (preload or single file components).  
 
 * [Overview features](wiki/Features)
 * [Getting started ](wiki/Getting-started)
