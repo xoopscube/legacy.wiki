@@ -1,14 +1,21 @@
-# Release Process
 
-* [New Version Release Process](New-Version-Release-Process) `[TODO]`
+## XCube Core Concept
 
-## Git Attributes
+XCube development by Minahito, core developer, addressed the challenges of software development for current and future parallel hardware architectures which are now dominated by multicore architectures. Thus implementing a task-oriented program execution on multicore systems with backward compatibility and a complementary concept of forward compatibility.  
 
-Git allows you to set the line ending properties for a repo directly using the text attribute in the .gitattributes file.  
-This file is committed into the repo and overrides the core.autocrlf setting, allowing you to ensure consistent behaviour  
-for all users regardless of their git settings.
+The XCube concept mediates between existing computing resources and applications on the one hand, and the high-level goals required for personalization at scale on the other. In a slide deck, Minahito depicts the developed architecture to support these new capabilities. The key features of the new architecture are the ability to interface with existing applications, while adding considerable support for tasks; the ability to incorporate other subsystems so that the platform adapts over time; and the ability to cope with resource variability and mobility. 
+He also described some of the software engineering challenges that arise in this context.
 
-[Git Attributes cross-platform](Development#git-attributes)
+
+
+* Self-initialization
+* Drive mechanism
+* Rendering sequence
+
+![Render Sequence](https://raw.githubusercontent.com/xoopscube/artwork-social-media/f9b35edbc1b3f9106d14588201f1b7203d64b510/images/xcl_dia_render_sequence.jpg)
+
+![implementation](https://github.com/xoopscube/artwork-social-media/blob/master/images/xcl_dia_render_base.jpg) 
+
 
 ## Compatibility mode
 XOOPSCube Legacy compatibility mode features a mechanism in which the XOOPSCube Web Application Platform emulates  
@@ -56,9 +63,20 @@ Design Frontend and Backend.
 Learn more about front-end and backend User Interface.  
 [GitHub Repository Themes](https://github.com/xoopscube/themes)
 
-## Articles 
-
-by @kilica 
+**Article by @kilica**
 
 * [All designers using XOOPS Cube Legacy 2.2 knows this ! - Qiita](http://qiita.com/items/757f6e1aa4ec5c2af123)
+
+
+## Release Process
+
+* [New Version Release Process](New-Version-Release-Process) `[TODO]`
+
+## Git Attributes
+
+Git allows you to set the line ending properties for a repo directly using the text attribute in the .gitattributes file.  
+This file is committed into the repo and overrides the core.autocrlf setting, allowing you to ensure consistent behaviour  
+for all users regardless of their git settings.
+
+[Git Attributes cross-platform](Development#git-attributes)
 
