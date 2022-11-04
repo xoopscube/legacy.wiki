@@ -38,11 +38,10 @@ and X-Update manager to install modules, themes and preloads (single file compon
 * [Localization ](wiki/Localization)
 * [Update Manager ](wiki/Update-manager)
 
-## XOOPSCube Documentation  
+## Documentation  
 
 The XOOPSCube Project documentation is organized into categories,  
 which are displayed in a tree-like navigation menu.
 
 This search function can be used to perform basic and advanced searches.
 
-[XOOPSCube Wiki](wiki/XOOPS-Cube-Wiki)
