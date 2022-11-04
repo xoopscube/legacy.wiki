@@ -1,5 +1,3 @@
-# XOOPSCube Features
-
 Below is a list of some of XOOPSCube Legacy features.
 
 - Installation Wizard
