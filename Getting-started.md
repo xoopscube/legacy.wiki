@@ -1,5 +1,6 @@
 
 Running a local instance (Linux, macOS, Windows) and deploying to your dedicated server or shared hosting is fairly easy.  
+
 The XCL bundle package is designed to run smoothly on any local server environment bundle LAMP, MAMP, XAMPP,  
 and dedicated server or shared hosting.  
   
@@ -48,16 +49,15 @@ Language</th>
 <td align="center">PHP version 7.2.x</td>
 </tr>
 <tr>
-<td align="center"><a href="https://apache.org/"><img src="https://raw.githubusercontent.com/xoopscube/artwork-social-media/master/icons/apache.svg" width="48px" height="48px" alt="Apache" title="Apache"></a></td>
-<td align="center"><br>
-<br />
-<a href="https://mysql.com/"><img src="https://raw.githubusercontent.com/xoopscube/artwork-social-media/master/icons/mysql.svg" width="48px" height="48px" alt="Mysql" title="Mysql"></a></td>
-<td align="center"><a href="https://php.net/"><img src="https://raw.githubusercontent.com/xoopscube/artwork-social-media/master/icons/php.svg" width="48px" height="48px" alt="php" title="php"></a></td>
+<td align="center"><a href="https://apache.org/" target="_blank"><img src="https://raw.githubusercontent.com/xoopscube/artwork-social-media/master/icons/apache.svg" width="48px" height="48px" alt="Apache" title="Apache"></a></td>
+<td align="center">
+<a href="https://mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/xoopscube/artwork-social-media/master/icons/mysql.svg" width="48px" height="48px" alt="Mysql" title="Mysql"></a></td>
+<td align="center"><a href="https://php.net/" target="_blank"><img src="https://raw.githubusercontent.com/xoopscube/artwork-social-media/master/icons/php.svg" width="48px" height="48px" alt="php" title="php"></a></td>
 </tr>
 <tr>
-<td align="center">https://apache.org</td>
-<td align="center">https://www.mysql.com</td>
-<td align="center">https://php.net</td>
+<td align="center"><a href="https://apache.org/" target="_blank">https://apache.org</a></td>
+<td align="center"><a href="https://mysql.com/" target="_blank">https://www.mysql.com</a></td>
+<td align="center"><a href="https://php.net/" target="_blank">https://php.net</a></td>
 </tr>
 </table>
 <br>  
@@ -106,6 +106,15 @@ the XCL Package is fully compatible with Composer, the de-facto standard for PHP
 
 With Composer, you have to install the necessary libraries under the safe folder /TRUST_PATH/vendor/  
 Once you have all the files, you can configure your cloud storage from X-elFinder admin dashboard.  
+
+## Software
+
+Useful Wikipedia articles with tables comparing general and technical information of Proprietary software, Free and open-source software.  
+
+<img src="https://xoopscube.org/uploads/fckeditor/server_database.png"> <a href="http://en.wikipedia.org/wiki/List_of_AMP_packages"> Local Test Server</a> : List of Apache–MySQL–PHP packages  
+<img src="https://xoopscube.org/uploads/fckeditor/script_edit.png"> <a href="http://en.wikipedia.org/wiki/Source_code_editor"> Source Code Editor</a> : Some well-known source code editors  
+<img src="https://xoopscube.org/uploads/fckeditor/picture_edit.png"> <a href="http://en.wikipedia.org/wiki/Comparison_of_raster_graphics_editors"> Graphics Editor</a> : Comparison of raster graphics editors  
+<img src="https://xoopscube.org/uploads/fckeditor/computer_go.png"> <a href="http://en.wikipedia.org/wiki/FTP_clients"> FTP Clients</a> : Comparison of FTP client software 
 
     
 ## Configuring Git to handle line endings
