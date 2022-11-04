@@ -7,24 +7,37 @@ The XCube concept mediates between existing computing resources and applications
 He also described some of the software engineering challenges that arise in this context.
 
 
+![Base Subsystem](https://raw.githubusercontent.com/xoopscube/artwork-social-media/f9b35edbc1b3f9106d14588201f1b7203d64b510/images/xcl_dia_render_sequence.jpg)
 
 * Self-initialization
 * Drive mechanism
 * Rendering sequence
 
-![Render Sequence](https://raw.githubusercontent.com/xoopscube/artwork-social-media/f9b35edbc1b3f9106d14588201f1b7203d64b510/images/xcl_dia_render_sequence.jpg)
+![Core implementation](https://github.com/xoopscube/artwork-social-media/blob/master/images/xcl_dia_render_base.jpg) 
 
-![implementation](https://github.com/xoopscube/artwork-social-media/blob/master/images/xcl_dia_render_base.jpg) 
+**Renderer Engine**
+
+Rendering sequence and final output.
+
+![Renderer Final Output](https://raw.githubusercontent.com/xoopscube/artwork-social-media/master/images/xcl_dia_render_layout_output.jpg)
+
+The core development follows a parallel programming methodology exploiting a  task-based view of application software for the effective use of larger choice of exchangeable subsystems or cluster systems. Task-based programming models with static or dynamic task creation was a main topic discussed by Minahito, core programmer, and the prominent developers then. Mainly because the mainstream web programming model, or web development trend was, and still largely sequential and sort of von Neumann oriented. Also because sophisticated programming techniques were required to access the parallel resources available (e.g. XCube Service). 
+Therefore, a change in developers mindset, about programming and software development, was imperative for making the capabilities of the new XCube core 
+available to web developers with various skills to create and release new subsystems architectures.
 
 
 ## Compatibility mode
-XOOPSCube Legacy compatibility mode features a mechanism in which the XOOPSCube Web Application Platform emulates  
+  
+Base subsystem "Legacy" compatibility mode features a mechanism in which the XOOPSCube Web Application Platform emulates  
 the older version, and mimics the XOOPS2 content management system in order to allow older or incompatible modules  
 and themes to remain compatible with the newer software architecture.
 
+
 ## Backward compatibility
+  
 Legacy backward compatibility is a property of XOOPSCube that allows for interoperability with the older XOOPS2 system.  
 It refers to the ability of newer versions of XOOPSCube to run modules or themes that worked under the previous version.
+
 
 ## Delegate and Preload
 Artcile by @suin [Japanese](http://qiita.com/items/6859401972c568056694)
@@ -45,7 +58,9 @@ Finally, I will explain about one-file hack.
 For more information on more advanced and practical methods   
 of combining delegates and preloads, see "3. One File Hack".
 
-## Smarty Template Engine
+## Renderer
+
+**Smarty Template Engine**    
 
 Smarty is a web template system written in PHP.  
 It is primarily promoted as a tool for separation of concerns.  
