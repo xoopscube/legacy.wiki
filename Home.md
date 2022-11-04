@@ -8,6 +8,7 @@ Web Application Platform and Content Management System
 ### Simple 
 
 XOOPSCube Legacy (XCL) is a free and open-source Web Application Platform (WAP) empowering site owners to build, manage and deploy scalable web applications, custom Content Management System (CMS), forums, community discussion board and knowledge management systems, or multiple blogs (e.g. WordPress).  
+
 The XCL bundle package is designed for easy usage and to benefit from the performance of the most popular web server stack: Apache, MySQL and PHP.
 
 ### Secure
@@ -17,11 +18,12 @@ However, the module Protector (©peak.ne.jp) is installed to provide an extra la
 
 ### Scalable 
 
-Scaling a web application platform means allowing more people to use the application and being able to meet increasing demand, without changing the code, data or the trusted system.
+Scaling a web application platform means allowing more people to use the application and being able to meet increasing demand, without changing the code, data or the trusted system. You can easily extend core functionality with modules or a new subsystem. XCube core provides many essential tools for maintaining a web platform and offers a great deal of functionality and customization options for your Content Management System. In fact, the customization options for your Web Application Platform and CMS-driven websites are nearly endless with preloads (single file component).
 
 ### Self-Host
 
-Self-hosted platforms are decentralized, allow for superior accessibility, customization of features and style, which means you are not dependent on a centralized service and are also free to choose your hosting service as the number of users grows. You have full control over your own data and services, rather than depending on expensive third-party services (cloud, saas).
+Self-hosted platforms are decentralized, allow for superior accessibility, customization of features and style, which means you are not dependent on a centralized service and are also free to choose your hosting service as the number of users grows.   
+You have full control over your own data and services, rather than depending on expensive third-party services (cloud, saas).
 
 
 ### XCL version 2.3.+
