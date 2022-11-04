@@ -3,7 +3,7 @@
 Below is a list of some of XOOPSCube Legacy features.
 
 - Installation Wizard
-- Admin Backend theme and templates
+- Backend Admin theme and templates
 - Frontend Theme and templates
 - Content Management System (CMS)
 - Localization and translation (GUI)
@@ -11,8 +11,15 @@ Below is a list of some of XOOPSCube Legacy features.
 - Blocks management
 - User management 
 - Group management 
+- Avatar management
+- Smiley management
+- Mata tag management (SEO)
+- Search Engine
+- Webmaster Tools (Bing, Google, Yandex)
+- URL Rewrite generator (Apache mod_rewrite)
 - User group permissions system
 - User Profile for easy customization (extra fields)
+- Comment management
 - Duplicatable forum module (discussion boar, comments)
 - Duplicatable content managemnt 
 - Trust system source
@@ -22,7 +29,6 @@ Below is a list of some of XOOPSCube Legacy features.
 - Notifications
 - Messages (optional forward to email)
 - Media management
-- Comment management
 - Debug function for easy development
 - Smarty Template engine
 - Caching mechanism
@@ -30,8 +36,8 @@ Below is a list of some of XOOPSCube Legacy features.
 - Templates management
 - Update manager dashboard for continuous delivery
 
-XOOPSCube Legacy is framework agnost — you have a free choice of PHP, JS, CSS frameworks  
+XOOPSCube Legacy is framework agnostic — you have a free choice of PHP, JS, CSS frameworks  
 and an abundant third-party modules and extensions (add-ons, preloads, single file components)   
-to customize functionality.
+to customize functionality without changing the trusted system.
 
 
