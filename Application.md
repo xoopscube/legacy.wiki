@@ -65,6 +65,8 @@ Summary of the key points from the `cubecore_init.php` file:
 
 ***
 
+## XCube Core
+
 ### XCube Root Class
 
 The `XCube_Root` class is a central class in the XCL framework, responsible for managing various aspects of the application. Here's a summary of its key methods:
