@@ -62,6 +62,31 @@ Summary of the key points from the `cubecore_init.php` file:
 > [!IMPORTANT]  
 > The `cubecore_init.php` file initializes the XoopsCube framework by including necessary files and setting up the main controller using the XCube_Root class. It also defines constants and file paths related to site configuration.
 
+```php
+
+//
+// XCube Core
+//
+require_once XOOPS_ROOT_PATH . '/core/XCube_Root.class.php';
+require_once XOOPS_ROOT_PATH . '/core/XCube_Controller.class.php';
+require_once XOOPS_ROOT_PATH . '/core/libs/IniHandler.class.php';
+
+//
+// IniHandler - default site, custom and distribution settings
+//
+define('XCUBE_SITE_SETTING_FILE', XOOPS_TRUST_PATH . '/settings/site_default.ini');
+define('XCUBE_SITE_CUSTOM_FILE', XOOPS_TRUST_PATH . '/settings/site_custom.ini');
+define('XCUBE_SITE_DIST_FILE', XOOPS_TRUST_PATH . '/settings/site_default.dist.ini'); // for CorePack
+define('XCUBE_SITE_CUSTOM_FILE_SALT', XOOPS_TRUST_PATH . '/settings/site_custom_' . XOOPS_SALT . '.ini');
+
+//
+// How does the system decide the main controller
+//
+$root=&XCube_Root::getSingleton();
+// Added XCUBE_SITE_DIST_FILE for distribution CorePack
+$root->loadSiteConfig(XCUBE_SITE_SETTING_FILE, XCUBE_SITE_DIST_FILE, XCUBE_SITE_CUSTOM_FILE, XCUBE_SITE_CUSTOM_FILE_SALT);
+$root->setupController();
+```
 
 ***
 
@@ -94,3 +119,57 @@ The `XCube_Controller` class is a base class for all controllers in the XCL fram
 6. `_processPreload( $path )`: A utility method to load files from a given path, instantiate sub-class objects, and add them to the filter chain.
 7. Other protected methods for creating and setting up various components like delegate manager, service manager, permission manager, role manager, context, and session.
 
+
+***
+
+### XCube_IniHandler
+
+The `XCube_IniHandler` class is a simple INI file parser that provides a convenient way to read and manipulate INI files in PHP. It reads an INI file into an array, allowing you to easily access individual values or sections of the configuration data.
+
+Here's a breakdown of the class:
+1. The constructor takes two parameters: `$filePath`, which is the path to the INI file to be loaded, and `$section`, which determines whether the INI file should be treated as having sections. If `$section` is true, each section in the INI file will be stored as a key in an associative array under its corresponding section name.
+2. The `_loadIni()` method reads the INI file and populates the internal configuration array with key-value pairs or sections. It uses regular expressions to identify comment lines, empty lines, and sections. Each line that isn't a comment or an empty line is treated as either a key-value pair or a section header.
+3. The `getConfig()` method retrieves a specific value from the configuration array based on the provided key and optional section name. If sections are enabled and no section name is given, it will default to retrieving values from the first section in the INI file.
+4. The `getSectionConfig()` method retrieves all the key-value pairs for a given section. If sections are not enabled, this method returns null.
+5. The `getAllConfig()` method returns the entire configuration array.
+
+Overall, the `XCube_IniHandler` class provides a straightforward way to work with INI files in PHP applications that require configuration data.
+
+***
+
+### XCube ActionFilter Class
+
+The `XCube_ActionFilter` class is an abstract base class that defines the interface for action filters in the XCL framework. Action filters are responsible for modifying or enforcing certain rules during the initialization and execution of controllers. These filters can be used to perform authentication, authorization, input validation, logging, caching, and other tasks.
+
+In XCL, an action filter is typically added to a controller using the `addActionFilter()` method. The `XCube_Controller` class manages an internal filter chain that is executed in order when the controller's filters are called.
+
+The `XCube_ActionFilter` class has three abstract methods:
+1. `preFilter()`: This method is called at the very beginning of the controller initialization process, before any other action filters are executed.
+2. `preBlockFilter()`: This method is called when the controller's pre-block filter chain is executed. It can be used for tasks such as setting up template data or manipulating module options.
+3. `postFilter()`: This method is called at the end of the controller's post-filter chain, after all other action filters have been executed.
+
+To create a custom action filter, you should extend the `XCube_ActionFilter` class and implement one or more of its abstract methods according to your specific requirements. For example:
+
+```php
+class MyCustomFilter extends XCube_ActionFilter {
+    public function preFilter() {
+        // Custom logic before controller initialization
+    }
+
+    public function preBlockFilter() {
+        // Custom logic during pre-block filter chain execution
+    }
+
+    public function postFilter() {
+        // Custom logic after controller execution
+    }
+}
+```
+
+Then, you can add your custom filter to a controller using the `addActionFilter()` method:
+
+```php
+$controller = new MyController();
+$filter = new MyCustomFilter($controller);
+$controller->addActionFilter($filter);
+```
