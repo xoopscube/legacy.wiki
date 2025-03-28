@@ -141,7 +141,7 @@ The `XCube_Controller` class is a base class for all controllers in the XCL fram
 
 ***
 
-### XCube_IniHandler
+### XCube IniHandler Class
 
 The `XCube_IniHandler` class is a simple INI file parser that provides a convenient way to read and manipulate INI files in PHP. It reads an INI file into an array, allowing you to easily access individual values or sections of the configuration data.
 
@@ -191,4 +191,48 @@ Then, you can add your custom filter to a controller using the `addActionFilter(
 $controller = new MyController();
 $filter = new MyCustomFilter($controller);
 $controller->addActionFilter($filter);
+```
+
+
+***
+
+### XCube Delegate Class
+
+The `XCube_Delegate` class in XoopsCube-based platforms is a fundamental component of the framework, which allows for modular and extensible event-driven programming. It serves as a way to decouple different parts of your code by allowing you to define delegates or events, and then register callbacks (functions) that will be executed when those events occur.
+
+Here are some key points about the `XCube_Delegate` mechanism:
+
+1. **Decoupling**: The delegate mechanism helps in decoupling modules and components within a larger system. Each module can define its own delegates, allowing other modules to subscribe to these events without needing to directly interact with them. This promotes modularity and enhances extensibility.
+
+2. **Event-Driven Programming**: By using delegates, you can create a more dynamic and flexible architecture where changes in one part of the system don't necessarily require significant changes in other parts. When an event is triggered, all subscribed callbacks are executed in sequence, allowing for customized behavior based on the specific requirements of each module or component.
+
+3. **Registration and Callbacks**: To use a delegate, you first need to create an instance of it. You can then register one or more callback functions with the delegate using the `register()` method. When an event is triggered, all registered callbacks are called in the order they were registered. Each callback function receives the same set of parameters passed when the event was triggered.
+
+4. **Delegates and Delegate Managers**: In XoopsCube, delegates are typically managed by a delegate manager (`XCube_DelegateManager`), which is responsible for creating and managing delegate instances. The delegate manager provides methods to register delegates, retrieve them by name, and reset their states (clear all callbacks).
+
+5. **Utility Class**: There's also a utility class, `XCube_DelegateUtils`, which provides static methods for calling delegates and handling string filters. This can be useful in various scenarios, such as triggering events or applying custom formatting to strings based on delegate functions.
+
+> [!IMPORTANT] 
+> Overall, the `XCube_Delegate` mechanism is an essential feature of XoopsCube's architecture that facilitates communication between different parts of a system, promoting both modularity and extensibility.
+
+> XCube_Ref class is an adapted reference pointer for XCube_Delegate.
+> 
+> 1) XCube_Ref : virtual function pointer
+> 2) XCube_Delegate : Simple mechanism for common delegation in XCube
+> 
+> Because of XCube_Delegate virtual function pointers, it is impossible to pass variables as references to
+XCube_Delegate::call(). In a such case, use this class as an adapter.
+> 
+> A virtual function is a member function that you expect to be redefined in derived classes.
+> When you refer to a derived class object using a pointer or a reference to the base class,
+> you can call a virtual function for that object and execute the derived class's version of the function.
+> 
+> [Final] a.k.a. Java the C++ way. This class is an expression of reference in delegation mechanism since PHP4.
+
+```php
+$object = new Object;
+$delegate->call($object); // since PHP4, functions will receive the copied value of $object.
+
+$object = new Object;
+$delegate->call(new XCube_Delegate($object)); // since PHP4, functions will receive the object.
 ```
