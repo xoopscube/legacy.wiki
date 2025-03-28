@@ -6,6 +6,8 @@
 
 ### index.php
 
+`> html/index.php`
+
 Summary of the key points from the `index.php` file and the `mainfile.php` file:
 
 1. The `index.php` file is the entry point for the XoopsCube application. It requires the `header.php` file and sets up some global options using the `$xoopsOption` array.
@@ -31,6 +33,8 @@ The `$xoopsOption` array and the delegate event 'Legacypage.Top.Access' are key 
 
 ### mainfile.php
 
+`> html/mainfile.php // read-only permissions`
+
 Summary of the key points from the `mainfile.php` file:
 
 1. This file is used to set up the XoopsCube environment by defining various configuration options using predefined constants and including necessary files.
@@ -48,6 +52,8 @@ Summary of the key points from the `mainfile.php` file:
 ***
 
 ### Cube Core Initialization
+
+`> html/include/cubecore_init.php`
 
 Summary of the key points from the `cubecore_init.php` file:
 
@@ -73,6 +79,7 @@ require_once XOOPS_ROOT_PATH . '/core/libs/IniHandler.class.php';
 
 //
 // IniHandler - default site, custom and distribution settings
+// The code snippets provided are various configuration files used in an XOOPSCube-based platform
 //
 define('XCUBE_SITE_SETTING_FILE', XOOPS_TRUST_PATH . '/settings/site_default.ini');
 define('XCUBE_SITE_CUSTOM_FILE', XOOPS_TRUST_PATH . '/settings/site_custom.ini');
@@ -88,9 +95,21 @@ $root->loadSiteConfig(XCUBE_SITE_SETTING_FILE, XCUBE_SITE_DIST_FILE, XCUBE_SITE_
 $root->setupController();
 ```
 
+`> trust_path/settings/`
+
+**definition.inc.php:** This file contains various constants used throughout the XoopsCube framework. It defines enumerations for side block positions, center block positions, visibility flags, match conditions, Smarty template paths and directories, cache and module/theme paths, library paths, PEAR paths, vendor paths, URLs, and user-related modules and utility classes.
+
+**site_default.ini:** This is the default site configuration INI file for XoopsCube. It contains various settings and configurations such as the root path, controller class, recommended modules, role manager class, salt value, primary preloads, components, and jQuery settings. The [RenderSystems] section specifies the available rendering systems and their paths, while other sections define specific configuration options for each component.
+
+**site_custom.ini.php:** This custom settings INI file is used to define additional rendering systems for the platform. It includes a [RenderSystems] section where you can specify different rendering system configurations. Each rendering system entry consists of a unique key and corresponding class path and name.
+
+**xupdate_mystores.ini.dist:** This configuration file is an example of how to register custom stores for the XoopsUpdater module. It defines the settings for one store named "My1". Each section represents a different store, and they are listed under the "My1" key. The properties include unique keys, store IDs, names, types (modules or themes), setting types (ini or json), and addon URLs.
+
 ***
 
 ## XCube Core
+
+`> html/core/`
 
 ### XCube Root Class
 
