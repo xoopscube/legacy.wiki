@@ -1,4 +1,4 @@
-# Understanding XCL's Render System Initialization
+# XCL's Admin Render System Initialization
 
 The XCL framework uses a sophisticated rendering system with different render systems for public and admin areas.  
 Let's keep refering to "core dual render" as a clear and descriptive term that gets the essential concept across  
