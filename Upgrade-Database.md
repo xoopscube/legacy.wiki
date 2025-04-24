@@ -2,6 +2,11 @@ Exporting an old MySQL 5.7 database to a new MySQL 8.x or MariaDB server and con
 
 Here's a comprehensive guide:
 
+
+> [!WARNING]
+> Before proceeding, backup your files (uploads) and database.
+
+
 ## 1. Export the MySQL 5.7 Database
 
 You'll use the `mysqldump` utility for this. It's crucial to include the `--default-character-set` option to ensure the data is exported with its current encoding.
