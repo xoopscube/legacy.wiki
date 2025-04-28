@@ -14,7 +14,7 @@ The XCL bundle package is designed for easy usage and to benefit from the perfor
 ### Secure
 
 XCube Core (©2005 Minahito, BSD) is secure by design, in software engineering, means that software products and capabilities have been designed to be foundationally secure.
-However, the module Protector (©peak.ne.jp) is installed to provide an extra layer of security to the subsystem Legacy — which ensures backwards compatibility with the older system XOOPS2 (©2002 Kazumi Ono @Onokazu, GPL2) and later XOOPS2-JP Japanese versions with multibyte character support.
+However, the module Protector (©peak.ne.jp) is bundled to provide an extra layer of security to the base subsystem Legacy — which ensures backwards compatibility with the older system XOOPS2 (©2002 Kazumi Ono @Onokazu, GPL2) and later XOOPS2-JP Japanese versions with multibyte character support.
 
 ### Scalable 
 
