@@ -179,4 +179,4 @@ Each block is added to the controller's block chain, which is processed by the r
 9. The final HTML is output
 
 This architecture allows for a highly modular and extensible admin interface where components like the dashboard  
-can be easily customized through preloads (single file comonent) without modifying core files.
+can be easily customized through preloads (single file component) without modifying core files.
