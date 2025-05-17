@@ -107,14 +107,14 @@ class YourModule_AdminMailBuilder extends XCube_AdminNotificationMailBuilder
 
 ---
 
-## MailBuilder Class Generator 
+## How to Use MailBuilder Generator 
 
 The custom mail builder class generates a PHP class extending XCube_AdminNotificationMailBuilder,   
 a basic email template for your notifications
 and the required language definitions for your module.
 
 
-### How to Use The MailBuilder class Form
+### The MailBuilder Class Generator
 
 1. Fill in the form fields with your desired values: 
 
