@@ -77,7 +77,7 @@ class YourModule_AdminMailBuilder extends XCube_AdminNotificationMailBuilder
 
 3. In your module's action class, use the Director and your custom Builder:
 
-   ```php
+```php
    protected function _sendAdminNotification($object) // Example method
    {
        $root = XCube_Root::getSingleton();
@@ -109,18 +109,38 @@ class YourModule_AdminMailBuilder extends XCube_AdminNotificationMailBuilder
 
 ## MailBuilder Class Generator 
 
+The custom mail builder class generates a PHP class extending XCube_AdminNotificationMailBuilder,   
+a basic email template for your notifications
+and the required language definitions for your module.
+
+
 ### How to Use The MailBuilder class Form
 
 1. Fill in the form fields with your desired values: 
 
-   - **Module Name**: The lowercase name of your module (e.g., "mymodule")
-   - **Subject Language Constant**: The language constant for email subjects
-   - **Subject Default**: Default subject text if language constant isn't defined
-   - **Message Language Constant**: The language constant for email messages
-   - **Message Generic**: Default message text if language constant isn't defined
-   - **Template Name**: Name of the email template file
-   - **Admin Group Preference Key**: Module preference key for admin group selection
-   - **Extra Admin Emails**: Additional email addresses to receive notifications
+**Module Name**     
+The lowercase name of your module (e.g., "mymodule")
+
+**Subject Language Constant**  
+The language constant for email subjects
+
+**Subject Default**  
+Default subject text if language constant isn't defined
+
+**Message Language Constant**  
+The language constant for email messages
+
+**Message Generic**  
+Default message text if language constant isn't defined
+
+**Template Name**  
+Name of the email template file
+
+**Admin Group Preference Key**  
+Module preference key for admin group selection
+
+**Extra Admin Emails**  
+Additional email addresses to receive notifications
 
 2. Click "Generate Code" to produce:  
 
