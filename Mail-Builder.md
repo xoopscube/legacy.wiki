@@ -288,3 +288,69 @@ Webmaster
 
 This documentation provides clarity for anyone who might want to customize the email template,   
 ensuring they use the correct tags that your module code makes available.
+
+## The xoopsMailer
+
+The mailer object you get from `$xoopsMailer = getMailer();` gives you an instance of the `xoopsmailer` class defined in `html/class/xoopsmailer.php`   This class is actually a wrapper around a more powerful mailer, `XoopsMultiMailer` which itself uses PHPMailer as its engine.
+
+The object returned by getMailer() is not limited to just sending a single, simple email to the admin.   
+It does allow for significant customization, much like what you'd expect from a more structured builder  
+pattern like `XCube_MailBuilder`
+
+### Multiple Recipients
+
+The `xoopsmailer` object has methods like `setToEmails($email_array)`, `setToUsers($user_object_array)`, and `setToGroups($group_object_array)`.   
+This means you can send the same email to multiple email addresses, multiple users, or all users within specific groups.  
+
+Usually, modules use `$xoopsMailer->setToEmails($this->xoopsConfig['adminmail']);` which sends to a single recipient (the admin email).   
+But you could pass an array of emails if needed.
+
+### Mail Templates
+
+It supports using mail templates using this:
+
+```php
+$xoopsMailer->setTemplateDir($mailTemplateDir);
+$xoopsMailer->setTemplate('module_support_request.tpl');
+$xoopsMailer->assign('CLIENT_NAME', $clientName);
+// ... other assigns ...
+```
+
+This allows you to separate the email's structure and content from your PHP code, making it easier to manage and translate.   
+
+Custom Headers, From Address, Subject, Body:
+
+- You can set custom headers `$xoopsMailer->addHeaders()`
+- You can set the "From" email and name `$xoopsMailer->setFromEmail()`, `$xoopsMailer->setFromName()`
+- You can set the subject and body `$xoopsMailer->setSubject()`, `$xoopsMailer->setBody()`
+
+
+### HTML vs. Plain Text
+
+The underlying `XoopsMultiMailer` is capable of sending HTML emails. While the basic `xoopsmailer` wrapper might primarily    
+focus on text-based templates, the capability is there if you delve into the multimailer property.
+
+### xoopsMailer vs XCube_MailBuilder
+
+`XCube_MailBuilder`, and its derivatives like `XCube_AdminNotificationMailBuilder`, is a higher-level abstraction provided   
+by the XOOPSCube framework. It offers a more structured, often delegate-driven, way to construct and send emails.  
+
+Typically, an `XCube_MailBuilder` instance will itself use an instance of `XoopsMultiMailer`   
+or a similar mailer object, often obtained via `getMailer()` or directly instantiated, to do the actual sending.   
+
+So, `getMailer()` gives you access to the foundational mailing capabilities that `XCube_MailBuilder` would also utilize.
+
+You can use the `xoopsmailer` object obtained from `getMailer()` in a fairly standard and capable way:
+
+- You set the "To" address (admin).
+- You set the "From" address (client's email).
+- You set the subject.
+
+You use a mail template (module_support_request.tpl) and assign variables to it for the body.   
+
+This is already more than just sending a "single simple email."    
+You're using templating, which is a form of customization.   
+If you needed to send to multiple admins or CC someone, the `$xoopsMailer` object has the methods to support that.
+
+So, while `XCube_MailBuilder` provides a more formalized "builder" pattern, the object from `getMailer()` is quite versatile  
+ and not just a simple "send one email to admin" tool.
